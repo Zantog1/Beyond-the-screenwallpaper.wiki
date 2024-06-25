@@ -31,6 +31,8 @@ Please note that the Application utilizes third-party services that have their o
 
 [Adjust](https://www.adjust.com/terms/privacy-policy)
 
+[Topon](https://help.toponad.com/docs/Privacy-Policy)
+
 The Service Provider may disclose User Provided and Automatically Collected Information:
 
 as required by law, such as to comply with a subpoena, or similar legal process;
